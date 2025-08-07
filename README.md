@@ -76,7 +76,7 @@ php artisan serve
 - Update mail, database, cloudinary, facebook, and google config in .env file
 
 ## Setup Facebook
-1. Go to [Facebook for Developers](#https://developers.facebook.com/apps/).
+1. Go to [Facebook for Developers](https://developers.facebook.com/apps/).
 
 2. Log in and create a new app (or select an existing one).
 
@@ -89,7 +89,7 @@ php artisan serve
 
 ## Setup Google
 
-1. Go to the [Google Cloud Console](#https://console.cloud.google.com/).
+1. Go to the [Google Cloud Console](https://console.cloud.google.com/).
 
 2. Create a new project (or select an existing one).
 
@@ -105,7 +105,7 @@ php artisan serve
 - GOOGLE_REDIRECT = your callback URL (must match what you set in Google)
 
 ## Setup Cloudinary
-1. Go to [Cloudinary](#https://cloudinary.com/) and sign up (free tier available).
+1. Go to [Cloudinary](https://cloudinary.com/) and sign up (free tier available).
 
 2. Go to Dashboard > API Keys > Generate New API Key
 
@@ -113,9 +113,9 @@ php artisan serve
 
 ## Setup Mail
 1. Enable 2-Step Verification and App Passwords in Gmail
-- Go to your [Google Account Security settings](#https://myaccount.google.com/security/).
+- Go to your [Google Account Security settings](https://myaccount.google.com/security/).
 - Enable 2-Step Verification.
-- Go to [Google App Password](#https://myaccount.google.com/apppasswords/).
+- Go to [Google App Password](https://myaccount.google.com/apppasswords/).
 - Generate an app password (give it a name like "Laravel").
 - Copy the generated password.
 
